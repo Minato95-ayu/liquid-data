@@ -1,0 +1,5 @@
+* text=auto
+*.aayu linguist-language=AAYU
+*.aayu linguist-detectable=true
+*.ay linguist-language=AAYU
+*.ay linguist-detectable=true

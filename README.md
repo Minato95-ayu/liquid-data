@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ghrit-igl/liquid-data"><img src="https://img.shields.io/badge/Healing-100%25_Bit--Exact-brightgreen?style=for-the-badge" alt="Healing Rate"/></a>
-  <a href="https://github.com/Ghrit-igl/liquid-data"><img src="https://img.shields.io/badge/Sharding-7--Layer_Molecular-blue?style=for-the-badge" alt="Molecular Sharding"/></a>
-  <a href="https://github.com/Ghrit-igl/liquid-data"><img src="https://img.shields.io/badge/Cache-O(1)_Fast_Route-cyan?style=for-the-badge" alt="Cache Speed"/></a>
+  <a href="https://github.com/Minato95-ayu/liquid-data"><img src="https://img.shields.io/badge/Healing-100%25_Bit--Exact-brightgreen?style=for-the-badge" alt="Healing Rate"/></a>
+  <a href="https://github.com/Minato95-ayu/liquid-data"><img src="https://img.shields.io/badge/Sharding-7--Layer_Molecular-blue?style=for-the-badge" alt="Molecular Sharding"/></a>
+  <a href="https://github.com/Minato95-ayu/liquid-data"><img src="https://img.shields.io/badge/Cache-O(1)_Fast_Route-cyan?style=for-the-badge" alt="Cache Speed"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="License"/></a>
 </p>
 
@@ -17,13 +17,13 @@
 1. **7-Layer Molecular Sharding**: Payload decomposition across microscopic cryptographic checkpoints.
 2. **Cryptographic Police Inspectors**: Constant-time verification tokens checking for unauthorized in-memory bit flips.
 3. **Automated Disaster Recovery**: In the event of catastrophic data corruption, parity shards reconstruct bit-exact records on the fly.
-4. **O(1) Instant Columnar Analytics**: Enables (1)$ immediate column sums without looping through millions of rows.
+4. **O(1) Instant Columnar Analytics**: Enables $O(1)$ immediate column sums without looping through millions of rows.
 
 ---
 
 ## 🏛️ System Architecture
 
-`mermaid
+```mermaid
 flowchart TD
     RAW["Raw Data / High-Throughput Stream"] --> SHARD["7-Layer Molecular Sharder"]
     SHARD --> PACK["Compressed Molecular Columnar Pack"]
@@ -37,14 +37,14 @@ flowchart TD
 
     PACK --> FAST["O(1) Prefix-Suffix Cache Routing"]
     FAST --> ANALYTICS["Zero-Loop Columnar Sum & Aggregations"]
-`
+```
 
 ---
 
 ## 🧪 20-Iteration Monte Carlo Torture Test Proof
 
 In rigorous automated stress testing, random byte corruption was injected across 20 independent cycles:
-`
+```
 ======================================================================
      20-ITERATION MONTE CARLO STRESS TEST: LIQUID DATA 2.0 ENGINE     
 ======================================================================
@@ -60,9 +60,9 @@ MONTE CARLO STATISTICAL SUMMARY:
   Zero Undetected Bit-Flips:        20 / 20
 ======================================================================
   TEST SUITE PASSED: 81/81 assertions verified cleanly.
-`
+```
 
 ---
 
 ## 📄 License
-MIT License (c) 2026 Ayush Kaushik ([@Ghrit-igl](https://github.com/Ghrit-igl)).
+MIT License (c) 2026 Ayush Kaushik ([@Minato95-ayu](https://github.com/Minato95-ayu)).
